@@ -1,0 +1,9 @@
+/* Rose (@duwop/theme-rose): an add-on theme for @duwop/theme. Installs to lib/duwop/themes/; the core
+   finds it there by itself (lib/theme.ts), no config edit. Selectors stay two-part so they beat the app's own tokens. */
+
+.dark[data-theme="rose"] {
+  --nh: 350;
+  --nc: 0.025;
+  --primary: oklch(0.8 0.12 5);
+  --glow2: oklch(0.7 0.13 320);
+}

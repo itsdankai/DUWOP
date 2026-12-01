@@ -1,0 +1,9 @@
+/* Ember (@duwop/theme-ember): an add-on theme for @duwop/theme. Installs to lib/duwop/themes/; the core
+   finds it there by itself (lib/theme.ts), no config edit. Selectors stay two-part so they beat the app's own tokens. */
+
+.dark[data-theme="ember"] {
+  --nh: 40;
+  --nc: 0.014;
+  --primary: oklch(0.72 0.18 45);
+  --glow2: oklch(0.6 0.2 25);
+}

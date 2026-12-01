@@ -4,6 +4,8 @@ CLAUDE.md
 AGENTS.md
 AGENTS.kit.md
 plan.md
+plan-shell.md
+reviews/
 saved-rounds.md
 origin/
 HANDOFF.md
@@ -12,3 +14,4 @@ HANDOFF.md
 *.png
 *.env
 .impeccable/
+.scratch/

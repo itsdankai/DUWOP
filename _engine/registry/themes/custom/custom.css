@@ -1,0 +1,11 @@
+/* Roll the dice (@duwop/theme-custom): an add-on theme for @duwop/theme. Installs to lib/duwop/themes/; the core
+   finds it there by itself (lib/theme.ts), no config edit. Selectors stay two-part so they beat the app's own tokens. */
+
+/* Custom: the random palette roller (lib/theme.ts rollPalette) sets --nh, --nc, --primary and --glow2
+   inline on <html>, which outranks these. These are only the look before the first roll. */
+.dark[data-theme="custom"] {
+  --nh: 200;
+  --nc: 0.03;
+  --primary: oklch(0.78 0.16 20);
+  --glow2: oklch(0.68 0.18 80);
+}
