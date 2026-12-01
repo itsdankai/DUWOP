@@ -1,0 +1,9 @@
+/* Forest (@duwop/theme-forest): an add-on theme for @duwop/theme. Installs to lib/duwop/themes/; the core
+   finds it there by itself (lib/theme.ts), no config edit. Selectors stay two-part so they beat the app's own tokens. */
+
+.dark[data-theme="forest"] {
+  --nh: 165;
+  --nc: 0.022;
+  --primary: oklch(0.76 0.15 155);
+  --glow2: oklch(0.7 0.12 120);
+}
