@@ -99,6 +99,11 @@ not an accent label. `theme-liquid` is the companion look: it retunes the glass 
 Pick the default look and the allowed themes in `lib/duwop-config.ts`. To save the look somewhere other
 than the browser, subscribe with `onLookChange(look => ...)`.
 
+**Try-it link:** open any page with `?duwop=theme:outrun,+neon,-glow,mode:light` to see a look without saving it
+(the DUWOP Chop Shop makes these). Ids the app doesn't have are skipped. While the link is open nothing is saved:
+not to the browser, not through `onLookChange`, not through the pickers' `onChange`. Clicks in the pickers still
+show; the app's own `applyLook` calls can't undo the link. Reload without it for the saved look.
+
 ## Sun / Moon switch
 
 Every app carries it at the right of the header's top row, on every page. It comes with `@duwop/theme`, so there is nothing else to install (an app that installed the theme before it did: `npx shadcn add @duwop/mode`).

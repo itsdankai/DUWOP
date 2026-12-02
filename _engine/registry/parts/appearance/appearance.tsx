@@ -22,6 +22,7 @@ import {
   lookForTheme,
   onLookChange,
   paletteVars,
+  previewing,
   rollPalette,
 } from "@/lib/theme";
 import { duwopConfig } from "@/lib/duwop-config";
@@ -50,7 +51,7 @@ export function Appearance({
   const editRef = useRef<HTMLButtonElement>(null);
   // The header switch changes the look too: keep this copy current so a pick here can't undo its mode.
   useEffect(() => {
-    const off = onLookChange(setLook);
+    const off = onLookChange(setLook, true);
     return () => {
       off();
     };
@@ -58,9 +59,9 @@ export function Appearance({
   const themes = allowedThemes();
   const theme = allThemes.find((t) => t.id === look.theme);
   const change = (patch: Partial<Look>) => {
-    const next = applyLook({ ...look, ...patch });
+    const next = applyLook({ ...look, ...patch }, { picked: true });
     setLook(next);
-    onChange?.(next);
+    if (!previewing) onChange?.(next); // a ?duwop= try-it link is never saved
   };
   const toggle = (id: string, on: boolean) =>
     change({
