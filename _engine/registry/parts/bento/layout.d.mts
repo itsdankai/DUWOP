@@ -32,6 +32,7 @@ export function rowLayoutsKey(space: string, ns?: string): string;
 export function oldLayoutKey(space: string, ns?: string): string;
 export function cleanItems(v: unknown, cols?: number): Record<string, Pos>;
 export function cleanName(v: unknown): string;
+export function readLayouts(storage: Store, space: string, sq?: number, ns?: string, cols?: number): Layouts | null;
 export function loadLayouts(storage: Store, space: string, sq?: number, ns?: string, cols?: number): Layouts;
 export function saveLayouts(storage: Store, space: string, st: Layouts, ns?: string): void;
 export function current(st: Layouts): Layout;
